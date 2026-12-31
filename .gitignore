@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local NHANES datasets and generated outputs
+/health_data/
+/Health_latest_cleaned.csv
+/project_files/
+*:Zone.Identifier
